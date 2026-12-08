@@ -1,0 +1,628 @@
+{
+  "generatedAt": "2026-12-08T06:17:21.681Z",
+  "date": "2026-12-08",
+  "inputs": {
+    "currentElevation": 3541.4,
+    "currentDate": "2026-12-06",
+    "projectedSWE": 1006,
+    "medianApr1SWE": 3686,
+    "currentSWE": 704
+  },
+  "scenarios": {
+    "dry": {
+      "swe": 755,
+      "releaseMultiplier": 1,
+      "projections": [
+        {
+          "date": "2027-01-01",
+          "elevation": 3536.5,
+          "storage": 7.32
+        },
+        {
+          "date": "2027-02-01",
+          "elevation": 3532.4,
+          "storage": 7.099
+        },
+        {
+          "date": "2027-03-01",
+          "elevation": 3529.4,
+          "storage": 6.936
+        },
+        {
+          "date": "2027-04-01",
+          "elevation": 3528.6,
+          "storage": 6.895
+        },
+        {
+          "date": "2027-05-01",
+          "elevation": 3495.4,
+          "storage": 5.239
+        },
+        {
+          "date": "2027-06-01",
+          "elevation": 3436,
+          "storage": 3.111
+        },
+        {
+          "date": "2027-07-01",
+          "elevation": 3397.9,
+          "storage": 2.165
+        },
+        {
+          "date": "2027-08-01",
+          "elevation": 3376.1,
+          "storage": 1.81
+        },
+        {
+          "date": "2027-09-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-10-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-11-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-12-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-01-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-02-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-03-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-04-01",
+          "elevation": 3370,
+          "storage": 1.71
+        }
+      ],
+      "lowPoint": {
+        "date": "2027-09-01",
+        "elevation": 3370,
+        "storage": 1.71
+      },
+      "crossedThresholds": [
+        {
+          "elevation": 3700,
+          "label": "Full Pool",
+          "severity": "safe"
+        },
+        {
+          "elevation": 3575,
+          "label": "Upper/Mid Tier Boundary",
+          "severity": "caution"
+        },
+        {
+          "elevation": 3525,
+          "label": "DROA Protection Target",
+          "severity": "warning"
+        },
+        {
+          "elevation": 3500,
+          "label": "Emergency Operations",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3490,
+          "label": "Min Power Pool",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3470,
+          "label": "Penstock Intake",
+          "severity": "critical"
+        }
+      ]
+    },
+    "base": {
+      "swe": 1006,
+      "releaseMultiplier": 1,
+      "projections": [
+        {
+          "date": "2027-01-01",
+          "elevation": 3536.5,
+          "storage": 7.32
+        },
+        {
+          "date": "2027-02-01",
+          "elevation": 3532.4,
+          "storage": 7.099
+        },
+        {
+          "date": "2027-03-01",
+          "elevation": 3529.4,
+          "storage": 6.936
+        },
+        {
+          "date": "2027-04-01",
+          "elevation": 3528.6,
+          "storage": 6.895
+        },
+        {
+          "date": "2027-05-01",
+          "elevation": 3498.9,
+          "storage": 5.391
+        },
+        {
+          "date": "2027-06-01",
+          "elevation": 3447.5,
+          "storage": 3.459
+        },
+        {
+          "date": "2027-07-01",
+          "elevation": 3417,
+          "storage": 2.6
+        },
+        {
+          "date": "2027-08-01",
+          "elevation": 3401.9,
+          "storage": 2.245
+        },
+        {
+          "date": "2027-09-01",
+          "elevation": 3391.6,
+          "storage": 2.063
+        },
+        {
+          "date": "2027-10-01",
+          "elevation": 3387.1,
+          "storage": 1.99
+        },
+        {
+          "date": "2027-11-01",
+          "elevation": 3378.1,
+          "storage": 1.843
+        },
+        {
+          "date": "2027-12-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-01-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-02-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-03-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-04-01",
+          "elevation": 3370,
+          "storage": 1.71
+        }
+      ],
+      "lowPoint": {
+        "date": "2027-12-01",
+        "elevation": 3370,
+        "storage": 1.71
+      },
+      "crossedThresholds": [
+        {
+          "elevation": 3700,
+          "label": "Full Pool",
+          "severity": "safe"
+        },
+        {
+          "elevation": 3575,
+          "label": "Upper/Mid Tier Boundary",
+          "severity": "caution"
+        },
+        {
+          "elevation": 3525,
+          "label": "DROA Protection Target",
+          "severity": "warning"
+        },
+        {
+          "elevation": 3500,
+          "label": "Emergency Operations",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3490,
+          "label": "Min Power Pool",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3470,
+          "label": "Penstock Intake",
+          "severity": "critical"
+        }
+      ]
+    },
+    "wet": {
+      "swe": 1258,
+      "releaseMultiplier": 1,
+      "projections": [
+        {
+          "date": "2027-01-01",
+          "elevation": 3536.5,
+          "storage": 7.32
+        },
+        {
+          "date": "2027-02-01",
+          "elevation": 3532.4,
+          "storage": 7.099
+        },
+        {
+          "date": "2027-03-01",
+          "elevation": 3529.4,
+          "storage": 6.936
+        },
+        {
+          "date": "2027-04-01",
+          "elevation": 3528.6,
+          "storage": 6.895
+        },
+        {
+          "date": "2027-05-01",
+          "elevation": 3502.1,
+          "storage": 5.544
+        },
+        {
+          "date": "2027-06-01",
+          "elevation": 3458.4,
+          "storage": 3.808
+        },
+        {
+          "date": "2027-07-01",
+          "elevation": 3433.3,
+          "storage": 3.036
+        },
+        {
+          "date": "2027-08-01",
+          "elevation": 3420.4,
+          "storage": 2.681
+        },
+        {
+          "date": "2027-09-01",
+          "elevation": 3412.7,
+          "storage": 2.499
+        },
+        {
+          "date": "2027-10-01",
+          "elevation": 3409.6,
+          "storage": 2.426
+        },
+        {
+          "date": "2027-11-01",
+          "elevation": 3403.4,
+          "storage": 2.279
+        },
+        {
+          "date": "2027-12-01",
+          "elevation": 3391.1,
+          "storage": 2.054
+        },
+        {
+          "date": "2028-01-01",
+          "elevation": 3374.4,
+          "storage": 1.781
+        },
+        {
+          "date": "2028-02-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-03-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-04-01",
+          "elevation": 3370,
+          "storage": 1.71
+        }
+      ],
+      "lowPoint": {
+        "date": "2028-02-01",
+        "elevation": 3370,
+        "storage": 1.71
+      },
+      "crossedThresholds": [
+        {
+          "elevation": 3700,
+          "label": "Full Pool",
+          "severity": "safe"
+        },
+        {
+          "elevation": 3575,
+          "label": "Upper/Mid Tier Boundary",
+          "severity": "caution"
+        },
+        {
+          "elevation": 3525,
+          "label": "DROA Protection Target",
+          "severity": "warning"
+        },
+        {
+          "elevation": 3500,
+          "label": "Emergency Operations",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3490,
+          "label": "Min Power Pool",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3470,
+          "label": "Penstock Intake",
+          "severity": "critical"
+        }
+      ]
+    },
+    "base_high_release": {
+      "swe": 1006,
+      "releaseMultiplier": 1.2,
+      "projections": [
+        {
+          "date": "2027-01-01",
+          "elevation": 3535.5,
+          "storage": 7.265
+        },
+        {
+          "date": "2027-02-01",
+          "elevation": 3530.6,
+          "storage": 7
+        },
+        {
+          "date": "2027-03-01",
+          "elevation": 3526.9,
+          "storage": 6.804
+        },
+        {
+          "date": "2027-04-01",
+          "elevation": 3526,
+          "storage": 6.755
+        },
+        {
+          "date": "2027-05-01",
+          "elevation": 3488.8,
+          "storage": 4.951
+        },
+        {
+          "date": "2027-06-01",
+          "elevation": 3418.4,
+          "storage": 2.632
+        },
+        {
+          "date": "2027-07-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-08-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-09-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-10-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-11-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2027-12-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-01-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-02-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-03-01",
+          "elevation": 3370,
+          "storage": 1.71
+        },
+        {
+          "date": "2028-04-01",
+          "elevation": 3370,
+          "storage": 1.71
+        }
+      ],
+      "lowPoint": {
+        "date": "2027-07-01",
+        "elevation": 3370,
+        "storage": 1.71
+      },
+      "crossedThresholds": [
+        {
+          "elevation": 3700,
+          "label": "Full Pool",
+          "severity": "safe"
+        },
+        {
+          "elevation": 3575,
+          "label": "Upper/Mid Tier Boundary",
+          "severity": "caution"
+        },
+        {
+          "elevation": 3525,
+          "label": "DROA Protection Target",
+          "severity": "warning"
+        },
+        {
+          "elevation": 3500,
+          "label": "Emergency Operations",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3490,
+          "label": "Min Power Pool",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3470,
+          "label": "Penstock Intake",
+          "severity": "critical"
+        }
+      ]
+    },
+    "base_low_release": {
+      "swe": 1006,
+      "releaseMultiplier": 0.8,
+      "projections": [
+        {
+          "date": "2027-01-01",
+          "elevation": 3537.5,
+          "storage": 7.374
+        },
+        {
+          "date": "2027-02-01",
+          "elevation": 3534.2,
+          "storage": 7.197
+        },
+        {
+          "date": "2027-03-01",
+          "elevation": 3531.8,
+          "storage": 7.067
+        },
+        {
+          "date": "2027-04-01",
+          "elevation": 3531.2,
+          "storage": 7.034
+        },
+        {
+          "date": "2027-05-01",
+          "elevation": 3507.9,
+          "storage": 5.832
+        },
+        {
+          "date": "2027-06-01",
+          "elevation": 3471.7,
+          "storage": 4.286
+        },
+        {
+          "date": "2027-07-01",
+          "elevation": 3451.8,
+          "storage": 3.599
+        },
+        {
+          "date": "2027-08-01",
+          "elevation": 3443,
+          "storage": 3.315
+        },
+        {
+          "date": "2027-09-01",
+          "elevation": 3438.1,
+          "storage": 3.169
+        },
+        {
+          "date": "2027-10-01",
+          "elevation": 3436,
+          "storage": 3.111
+        },
+        {
+          "date": "2027-11-01",
+          "elevation": 3431.7,
+          "storage": 2.993
+        },
+        {
+          "date": "2027-12-01",
+          "elevation": 3425.2,
+          "storage": 2.813
+        },
+        {
+          "date": "2028-01-01",
+          "elevation": 3416.8,
+          "storage": 2.595
+        },
+        {
+          "date": "2028-02-01",
+          "elevation": 3409.3,
+          "storage": 2.418
+        },
+        {
+          "date": "2028-03-01",
+          "elevation": 3403.7,
+          "storage": 2.287
+        },
+        {
+          "date": "2028-04-01",
+          "elevation": 3402.3,
+          "storage": 2.255
+        }
+      ],
+      "lowPoint": {
+        "date": "2028-04-01",
+        "elevation": 3402.3,
+        "storage": 2.255
+      },
+      "crossedThresholds": [
+        {
+          "elevation": 3700,
+          "label": "Full Pool",
+          "severity": "safe"
+        },
+        {
+          "elevation": 3575,
+          "label": "Upper/Mid Tier Boundary",
+          "severity": "caution"
+        },
+        {
+          "elevation": 3525,
+          "label": "DROA Protection Target",
+          "severity": "warning"
+        },
+        {
+          "elevation": 3500,
+          "label": "Emergency Operations",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3490,
+          "label": "Min Power Pool",
+          "severity": "danger"
+        },
+        {
+          "elevation": 3470,
+          "label": "Penstock Intake",
+          "severity": "critical"
+        }
+      ]
+    }
+  }
+}
