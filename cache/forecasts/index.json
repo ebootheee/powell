@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T06:32:16.895Z",
-  "count": 261,
+  "generatedAt": "2026-12-23T06:16:43.582Z",
+  "count": 262,
   "snapshots": [
     {
       "date": "2026-03-19",
@@ -1827,6 +1827,13 @@
       "currentElevation": 3541.6,
       "projectedSWE": 4412,
       "baseLow": 3527.4,
+      "baseLowDate": "2028-04-01"
+    },
+    {
+      "date": "2026-12-23",
+      "currentElevation": 3541.5,
+      "projectedSWE": 4412,
+      "baseLow": 3527.3,
       "baseLowDate": "2028-04-01"
     }
   ]
